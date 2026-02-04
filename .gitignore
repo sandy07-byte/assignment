@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Database
+notes.db
+notes.db-shm
+notes.db-wal
+
+# Environment variables
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

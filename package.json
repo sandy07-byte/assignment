@@ -1,0 +1,24 @@
+{
+    "name": "notes-api",
+    "version": "1.0.0",
+    "description": "Minimal REST API for managing notes",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js"
+    },
+    "keywords": [
+        "notes",
+        "api",
+        "rest",
+        "express",
+        "sqlite"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.18.2",
+        "sqlite3": "^5.1.6",
+        "express-rate-limit": "^7.1.5"
+    }
+}
